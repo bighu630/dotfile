@@ -27,6 +27,7 @@ plugins=(
 )
 
 source $ZSH/oh-my-zsh.sh
+true  # 重置退出码，防止 oh-my-zsh 加载过程中的错误（如 .zcompdump 只读）导致 prompt 显示红色
 
 # --- 别名 ---
 source ~/.zshrc-alias
