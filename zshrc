@@ -41,6 +41,7 @@ source ~/.zsh_api.zsh
 # ============================================================
 
 # --- npm 配置 ---
+# 需要先执行这个 -> mkdir -p ~/.npm-packages && npm config set prefix '~/.npm-packages'
 NPM_PACKAGES="${HOME}/.npm-packages"
 NODE_PATH="$NPM_PACKAGES/lib/node_modules:$NODE_PATH"
 PATH="$NPM_PACKAGES/bin:$PATH"
@@ -145,3 +146,5 @@ source ~/.oh-my-zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+echo "EXIT_CODE: $?"
