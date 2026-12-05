@@ -68,6 +68,7 @@ window-rule {
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
     match app-id="com.follow.clash"
     match app-id="org.kde.dolphin"
+    match title="Telegram Web"
     open-floating true
 }
 
@@ -106,6 +107,7 @@ window-rule {
     match app-id="Meeting"
     match app-id="hyprland-share-picker"
     match app-id="^com.gabm.satty$"
+    match app-id="^org.gnome.Nautilus$"
 
     open-floating true
 }
