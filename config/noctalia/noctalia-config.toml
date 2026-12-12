@@ -337,7 +337,7 @@ up = [ "Up" ]
 validate = [ "Return", "KP_Enter", "space" ]
 
 [location]
-address = "麻城"
+address = "深圳"
 auto_locate = false
 custom_schedule = true
 sunrise = "07:00"
@@ -361,20 +361,20 @@ transition_duration = 1500.0
 wallpaper = ""
 
 [lockscreen_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
+widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1", "lockscreen-login-box@winit" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
     major_interval = 4
-    visible = true
+    visible = false
 
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
     cx = 960.0
-    cy = 881.5
+    cy = 898.0
     enabled = true
     output = "HDMI-A-1"
     placement_height = 0.0
@@ -403,16 +403,46 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 934.0
-    cy = 968.4999389648438
+    cx = 1143.0
+    cy = 1202.074951171875
     enabled = true
     output = "eDP-1"
-    placement_height = 1273.0
-    placement_width = 2036.0
+    placement_height = 1429.0
+    placement_width = 2286.0
     rotation = 0.0
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 0.92
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@winit"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 795.0
+    cy = 1767.0
+    enabled = true
+    output = "winit"
+    placement_height = 1949.0
+    placement_width = 1589.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@winit".settings]
         background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
@@ -520,13 +550,11 @@ terminal = "foot"
 auto_update = "all"
 enabled = [
     "bighu630/text-sync",
-    "cleboost/ssh-launcher",
+    "noctalia/translator",
     "bighu630/shell-command",
     "bighu630/nc-screen-recorder",
     "mdj2812/mihomo-control",
-    "nightwatch75/todo",
-    "thaer99ob/default-apps",
-    "noctalia/translator"
+    "thaer99ob/default-apps"
 ]
 
     [[plugins.source]]
@@ -548,7 +576,7 @@ enabled = [
     name = "bighu630"
 
 [shell]
-avatar_path = "/home/ivhu/.face"
+avatar_path = "/home/bighu/.face"
 button_borders = true
 card_borders = true
 circular_avatar = true
@@ -566,7 +594,7 @@ font_family = "PingFang SC Medium"
 input_borders = true
 launch_apps_as_systemd_services = true
 launch_apps_custom_command = ""
-niri_overview_close_on_launch_enabled = false
+niri_overview_close_on_launch_enabled = true
 niri_overview_type_to_launch_enabled = true
 offline_mode = false
 panel_anchor_bar = "default"
@@ -941,6 +969,7 @@ scale = 0.9000000000000001
 type = "network"
 
 [widget.network_rx]
+capsule = false
 highlight_color = "on_tertiary"
 stat = "net_rx"
 type = "sysmon"
@@ -1022,6 +1051,7 @@ label_content = "download"
 type = "mdj2812/mihomo-control:widget"
 
 [widget.widget_2]
+capsule = false
 font_scale = 1.1
 label_content = "download"
 type = "mdj2812/mihomo-control:widget"
