@@ -978,15 +978,16 @@ stat = "cpu_temp"
 type = "sysmon"
 
 [widget.text_sync]
-capsule = true
+capsule = false
 capsule_fill = "surface_container"
+capsule_padding = 10
 file_path = "/dev/shm/lyrics"
 font_family = "HackGen35 Console NF Bolb"
 font_scale = 1.1
 font_weight = 700
 max_chars = 37
 refresh_interval = 100
-text_color = "primary"
+text_color = "tertiary"
 type = "bighu630/text-sync:text_sync"
 
     [widget.text_sync.actions]
