@@ -1,4 +1,5 @@
 [accessibility]
+font_scale = 1.0
 high_contrast = false
 ui_scale = 1.0
 
@@ -26,7 +27,7 @@ order = [ "default" ]
     auto_hide = false
     auto_hide_delay_ms = 0
     auto_hide_reserve_space = false
-    background_opacity = 0.18999999761581421
+    background_opacity = 0.1899999976158142
     border = "outline_variant"
     border_width = 0.0
     capsule = true
@@ -34,7 +35,7 @@ order = [ "default" ]
     capsule_fill = "surface_container"
     capsule_opacity = 1.0
     capsule_padding = 6.0
-    capsule_thickness = 0.80000001192092896
+    capsule_thickness = 0.800000011920929
     center = [ "group:g1" ]
     compositor_blur = true
     concave_edge_corners = true
@@ -54,9 +55,9 @@ order = [ "default" ]
         "control-center",
         "widget_3"
     ]
-    font_family = "PingFang SC Medium"
+    font_family = "苹方 粗体"
     font_scale = 1.0
-    font_weight = 500
+    font_weight = 400
     hover_highlight = true
     layer = "top"
     margin_edge = 0
@@ -92,7 +93,7 @@ order = [ "default" ]
         fill = "on_primary"
         id = "g1"
         members = [ "clock", "workspaces" ]
-        opacity = 0.55000001192092896
+        opacity = 0.550000011920929
         padding = 6.0
 
         [[bar.default.capsule_group]]
@@ -103,7 +104,7 @@ order = [ "default" ]
         fill = "surface_container"
         id = "g2"
         members = [ "widget", "network_rx" ]
-        opacity = 0.61000001430511475
+        opacity = 0.6100000143051147
         padding = 6.0
 
         [[bar.default.capsule_group]]
@@ -213,7 +214,7 @@ active_opacity = 1.0
 active_scale = 1.0
 auto_hide = false
 auto_hide_reveal_delay_ms = 250
-background_opacity = 0.68000000715255737
+background_opacity = 0.6800000071525574
 border = "outline_variant"
 border_width = 0.0
 colorize_icons = false
@@ -224,8 +225,8 @@ enabled = false
 icon_saturation = 1.0
 icon_shadow = false
 icon_size = 48
-inactive_opacity = 0.85000002384185791
-inactive_scale = 0.85000002384185791
+inactive_opacity = 0.8500000238418579
+inactive_scale = 0.8500000238418579
 item_spacing = 6
 launcher_custom_image = ""
 launcher_custom_image_colorize = false
@@ -340,7 +341,7 @@ address = "麻城"
 auto_locate = false
 custom_schedule = true
 sunrise = "07:00"
-sunset = "19:00"
+sunset = "18:00"
 
 [lockscreen]
 allow_empty_password = false
@@ -360,20 +361,20 @@ transition_duration = 1500.0
 wallpaper = ""
 
 [lockscreen_widgets]
-enabled = true
+enabled = false
 schema_version = 2
 widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
     major_interval = 4
-    visible = false
+    visible = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
     cx = 960.0
-    cy = 898.0
+    cy = 881.5
     enabled = true
     output = "HDMI-A-1"
     placement_height = 0.0
@@ -393,6 +394,7 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -401,12 +403,12 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1066.5
-    cy = 1121.3197021484375
+    cx = 934.0
+    cy = 968.4999389648438
     enabled = true
     output = "eDP-1"
-    placement_height = 1333.0
-    placement_width = 2133.0
+    placement_height = 1273.0
+    placement_width = 2036.0
     rotation = 0.0
     type = "login_box"
 
@@ -415,13 +417,14 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
-        input_opacity = 0.92000000000000004
+        input_opacity = 1.0
         input_radius = 6.0
         layout = "regular"
         show_caps_lock = true
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -434,7 +437,7 @@ temperature_day = 7600
 temperature_night = 4400
 
 [notification]
-background_opacity = 0.84999996423721313
+background_opacity = 0.8499999642372131
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -459,7 +462,7 @@ show_progress_bar = true
 width = 360
 
 [osd]
-background_opacity = 0.78999996185302734
+background_opacity = 0.7899999618530273
 border = true
 border_color = "outline_variant"
 border_width = 1.0
@@ -505,6 +508,10 @@ secret = "522faa46cef4505613900c31411daf22"
 [plugin_settings."nightwatch75/todo"]
 todo_folder = "/home/ivhu/dotfile/config/noctalia/plugins"
 
+[plugin_settings."noctalia/translator"]
+deepl_api_key = "134760df-bc51-4286-b83b-efb2b25b2f65:fx"
+provider = "deepl"
+
 [plugin_settings."yuuto/arch-updater"]
 auto_check_hours = 3
 terminal = "foot"
@@ -513,12 +520,13 @@ terminal = "foot"
 auto_update = "all"
 enabled = [
     "bighu630/text-sync",
-    "nightwatch75/todo",
-    "noctalia/translator",
+    "cleboost/ssh-launcher",
     "bighu630/shell-command",
     "bighu630/nc-screen-recorder",
     "mdj2812/mihomo-control",
-    "yuuto/arch-updater"
+    "nightwatch75/todo",
+    "thaer99ob/default-apps",
+    "noctalia/translator"
 ]
 
     [[plugins.source]]
@@ -540,7 +548,7 @@ enabled = [
     name = "bighu630"
 
 [shell]
-avatar_path = ""
+avatar_path = "/home/ivhu/.face"
 button_borders = true
 card_borders = true
 circular_avatar = true
@@ -664,10 +672,7 @@ umbriel_overview_type_to_launch_enabled = false
     [shell.screenshot]
     annotate = false
     append_mode_suffix = true
-    close_on_copy = true
-    close_on_save = true
     confirm_region = false
-    copy_on_close = false
     copy_to_clipboard = true
     directory = "/home/ivhu/图片/屏幕截图"
     filename_pattern = ""
@@ -677,7 +682,7 @@ umbriel_overview_type_to_launch_enabled = false
     pipe_to_command = false
     quality = 90
     region_border_width = 2.0
-    region_dim_opacity = 0.64999997615814209
+    region_dim_opacity = 0.6499999761581421
     region_modifier = "none"
     remember_last_region = false
     save_to_file = true
@@ -749,7 +754,7 @@ umbriel_overview_type_to_launch_enabled = false
         variant = "destructive"
 
     [shell.shadow]
-    alpha = 0.55000001192092896
+    alpha = 0.550000011920929
     direction = "down"
 
     [shell.window_switcher]
@@ -817,7 +822,7 @@ wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "gtk3", "gtk4", "kcolorscheme", "niri", "qt" ]
-    community_ids = [ "pi-agent", "vscode", "zed", "steam", "rofi", "obs", "papirus-icons", "yazi" ]
+    community_ids = [ "pi-agent", "gimp", "vscode", "zed", "steam", "rofi", "obs", "papirus-icons" ]
     enable_builtin_templates = true
     enable_community_templates = true
 
@@ -932,7 +937,7 @@ type = "media"
 
 [widget.network]
 enabled = false
-scale = 0.90000000000000013
+scale = 0.9000000000000001
 type = "network"
 
 [widget.network_rx]
@@ -976,6 +981,9 @@ type = "sysmon"
 capsule = true
 capsule_fill = "surface_container"
 file_path = "/dev/shm/lyrics"
+font_family = "HackGen35 Console NF Bolb"
+font_scale = 1.1
+font_weight = 700
 max_chars = 37
 refresh_interval = 100
 text_color = "primary"
@@ -994,12 +1002,13 @@ label = ""
 type = "nightwatch75/todo:todo"
 
 [widget.todo_2]
+label = ""
 type = "nightwatch75/todo:todo"
 
 [widget.tray]
 colorize_icons = false
 match_adjacent_spacing = true
-scale = 0.94999999999999996
+scale = 1.05
 type = "tray"
 
 [widget.wallpaper]
@@ -1012,6 +1021,7 @@ label_content = "download"
 type = "mdj2812/mihomo-control:widget"
 
 [widget.widget_2]
+font_scale = 1.1
 label_content = "download"
 type = "mdj2812/mihomo-control:widget"
 
