@@ -109,6 +109,7 @@ window-rule {
     match app-id="^com.gabm.satty$"
     match app-id="^org.gnome.Nautilus$"
     match app-id="^xdg-desktop-portal-gtk$"
+    match app-id="^wechat$"
 
     open-floating true
 }
