@@ -1,4 +1,4 @@
 WebBrowser=firefox
-FileManager=custom-FileManager
+FileManager=nautilus
 TerminalEmulator=alacritty
 

@@ -1,0 +1,75 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "w1",
+      "custom_name": "[1] ~",
+      "identity_cwd": "/home/bighu",
+      "public_pane_numbers": {
+        "15": 23,
+        "12": 20,
+        "2": 10
+      },
+      "next_public_pane_number": 24,
+      "public_tab_numbers": [
+        8,
+        18,
+        21
+      ],
+      "next_public_tab_number": 22,
+      "tabs": [
+        {
+          "custom_name": "music",
+          "layout": {
+            "Pane": 2
+          },
+          "panes": {
+            "2": {
+              "cwd": "/home/bighu",
+              "label": "Shell"
+            }
+          },
+          "zoomed": false,
+          "focused": 2,
+          "root_pane": 2
+        },
+        {
+          "custom_name": "下载 › node-MainThread › π - 下载",
+          "layout": {
+            "Pane": 12
+          },
+          "panes": {
+            "12": {
+              "cwd": "/home/bighu/下载",
+              "label": "node-MainThread › π - 下载"
+            }
+          },
+          "zoomed": false,
+          "focused": 12,
+          "root_pane": 12
+        },
+        {
+          "custom_name": "cn_rep+_3568677664",
+          "layout": {
+            "Pane": 15
+          },
+          "panes": {
+            "15": {
+              "cwd": "/data/SteamLibrary/steamapps/common/The Binding of Isaac Rebirth/mods/cn_rep+_3568677664",
+              "label": "cn_rep+_3568677664"
+            }
+          },
+          "zoomed": false,
+          "focused": 15,
+          "root_pane": 15
+        }
+      ],
+      "active_tab": 2
+    }
+  ],
+  "active": 0,
+  "selected": 0,
+  "sidebar_width": null,
+  "sidebar_section_split": null,
+  "collapsed_space_keys": []
+}

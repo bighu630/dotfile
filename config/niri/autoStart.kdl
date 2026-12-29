@@ -3,7 +3,7 @@
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
 
-spawn-at-startup "noctalia"
+// mandara-retired: spawn-at-startup "noctalia"
 // spawn-at-startup "~/.local/bin/switchbg"
 spawn-at-startup "kwalletd6"
 spawn-sh-at-startup "wl-paste --watch cliphist store"

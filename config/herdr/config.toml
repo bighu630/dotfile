@@ -1,0 +1,16 @@
+onboarding = false
+
+[ui]
+pane_borders = "auto"
+pane_outer_borders = false
+pane_gaps = false
+sidebar_collapsed_mode = "hidden"
+sidebar_start_collapsed = true
+tab_bar_position = "bottom"
+prompt_new_tab_name = false
+
+[ui.toast]
+delivery = "system"
+
+[keys]
+prefix = "ctrl+space"

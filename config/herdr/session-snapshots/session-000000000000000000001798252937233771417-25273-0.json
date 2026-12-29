@@ -1,0 +1,75 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "w1",
+      "custom_name": "[1] ~",
+      "identity_cwd": "/home/bighu",
+      "public_pane_numbers": {
+        "12": 20,
+        "11": 19,
+        "2": 10
+      },
+      "next_public_pane_number": 21,
+      "public_tab_numbers": [
+        8,
+        17,
+        18
+      ],
+      "next_public_tab_number": 19,
+      "tabs": [
+        {
+          "custom_name": "music",
+          "layout": {
+            "Pane": 2
+          },
+          "panes": {
+            "2": {
+              "cwd": "/home/bighu",
+              "label": "Shell"
+            }
+          },
+          "zoomed": false,
+          "focused": 2,
+          "root_pane": 2
+        },
+        {
+          "custom_name": "mihomo-tui",
+          "layout": {
+            "Pane": 11
+          },
+          "panes": {
+            "11": {
+              "cwd": "/home/bighu",
+              "label": "mihomo-tui"
+            }
+          },
+          "zoomed": false,
+          "focused": 11,
+          "root_pane": 11
+        },
+        {
+          "custom_name": "下载 › config.toml - Nvim",
+          "layout": {
+            "Pane": 12
+          },
+          "panes": {
+            "12": {
+              "cwd": "/home/bighu/下载",
+              "label": "config.toml - Nvim"
+            }
+          },
+          "zoomed": false,
+          "focused": 12,
+          "root_pane": 12
+        }
+      ],
+      "active_tab": 2
+    }
+  ],
+  "active": 0,
+  "selected": 0,
+  "sidebar_width": null,
+  "sidebar_section_split": null,
+  "collapsed_space_keys": []
+}
