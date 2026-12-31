@@ -354,4 +354,4 @@ recent-windows {
 include "noctalia.kdl"
 
 // Mandara Shell (generated rules, binds and colors)
-include optional=true "/home/bighu/.config/mandara/generated/niri.kdl"
+include optional=true "~/.config/mandara/generated/niri.kdl"
