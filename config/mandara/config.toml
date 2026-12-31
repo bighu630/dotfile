@@ -39,7 +39,7 @@ desktop_colors = true
 
 [theme.source]
 kind = "wallpaper"
-path = "/home/bighu/图片/Wallpapers/bgn/【哲风壁纸】SNAFFUR-动漫少女.sync-conflict-20261129-120905-AQDFQVG.png"
+path = "/home/bighu/图片/Wallpapers/bgn/12.sync-conflict-20261129-120905-AQDFQVG.png"
 variant = "tonal-spot"
 seed = 0
 
@@ -209,7 +209,7 @@ picker_style = "slices"
 picker_size = 1.0
 picker_focus = 2.6
 picker_names = true
-path = "/home/bighu/图片/Wallpapers/bgn/【哲风壁纸】SNAFFUR-动漫少女.sync-conflict-20261129-120905-AQDFQVG.png"
+path = "/home/bighu/图片/Wallpapers/bgn/12.sync-conflict-20261129-120905-AQDFQVG.png"
 share_with_login = true
 depth_effect = true
 clock_x = 0.48613182

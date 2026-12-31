@@ -79,8 +79,8 @@ layout {
     background-color "transparent"
     focus-ring {
         width 1
-        active-gradient from="#bcc2ff" to="#dcbfff" angle=45
-        inactive-color "#29292f"
+        active-gradient from="#a9c7ff" to="#c9c5ff" angle=45
+        inactive-color "#282a2f"
         urgent-color "#ff9797"
     }
     gaps 0
