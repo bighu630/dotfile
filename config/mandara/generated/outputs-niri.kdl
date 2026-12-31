@@ -1,0 +1,10 @@
+
+// Displays (Studio → Displays)
+
+output "eDP-1" {
+    mode "3200x2000@90.000"
+    scale 1.40
+    transform "normal"
+    position x=0 y=0
+}
+// End Displays (Studio → Displays)

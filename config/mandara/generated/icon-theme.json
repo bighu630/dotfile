@@ -1,0 +1,35 @@
+{
+  "theme": "WhiteSur",
+  "before": [
+    {
+      "target": "gtk-3.0/settings.ini",
+      "value": "Papirus-Dark",
+      "created": false
+    },
+    {
+      "target": "gtk-4.0/settings.ini",
+      "value": "Papirus-Dark",
+      "created": false
+    },
+    {
+      "target": "kdeglobals",
+      "value": null,
+      "created": false
+    },
+    {
+      "target": "qt5ct/qt5ct.conf",
+      "value": "Papirus",
+      "created": false
+    },
+    {
+      "target": "qt6ct/qt6ct.conf",
+      "value": "Papirus",
+      "created": false
+    },
+    {
+      "target": "gsettings",
+      "value": "Papirus-Dark",
+      "created": false
+    }
+  ]
+}

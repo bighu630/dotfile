@@ -1,0 +1,264 @@
+# Mandara Login draft (Studio → Login & Lock Screens → Login). Install with `mandara greeter apply-config`.
+language = "auto"
+font = ""
+layout_version = 1
+
+[widgets]
+version = 2
+items = []
+units = "metric"
+
+[background]
+mode = "auto"
+video = "auto"
+video_dirs = ["/usr/share/mandara/login/videos"]
+image_dirs = ["/usr/share/mandara/login/backgrounds"]
+shuffle = true
+playlist = []
+clip_seconds = 30
+crossfade_ms = 1400
+still_seconds = 16
+still_fade_ms = 2600
+ken_burns = 0.12
+playback_rate = 1.0
+dim = 0.08
+vignette = 0.4
+grain = 1.0
+blur = 0.0
+tint = ""
+tint_strength = 0.0
+solid = ""
+orbs = true
+orb_intensity = 0.5
+user_wallpaper = true
+parallax = 14.0
+overlay = "none"
+
+[clock]
+format_24h = true
+seconds = false
+font = ""
+size = 150.0
+weight = 700
+opacity = 0.95
+roll_digits = true
+stacked = false
+tint = false
+idle_weight = 0
+face = "digits"
+
+[date]
+format = ""
+font = ""
+size = 24.0
+weight = 600
+opacity = 0.9
+
+[user]
+list = "all"
+avatar_shape = "bare"
+avatar_source = "auto"
+avatar_size = 95.0
+glow_ring = true
+show_name = true
+name_size = 20.0
+hidden = []
+switcher = "faces"
+
+[password]
+style = "glass"
+submit = "inside"
+mask = "shapes-to-dots"
+shape_hold_ms = 500
+accent_border = false
+text_size = 15.0
+width = 340.0
+height = 48.0
+placeholder = ""
+show_placeholder = true
+caps_hint = true
+reveal_toggle = true
+keystroke_ripple = true
+glow = true
+
+[session]
+default = ""
+x11 = true
+style = "pill"
+
+[power]
+suspend = true
+reboot = true
+poweroff = true
+labels = true
+style = "soft"
+size = 44.0
+
+[keyboard]
+layout = ""
+
+[banner]
+text = ""
+size = 14.0
+
+[card]
+enabled = false
+width = 460.0
+padding = 22.0
+radius = 22.0
+fill = ""
+opacity = 1.0
+border = 1.0
+border_color = ""
+back_button = true
+session_inside = true
+style = "plain"
+
+[logo]
+path = ""
+size = 56.0
+opacity = 0.9
+accent = false
+
+[theme]
+preset = "montaza-twilight"
+accent = ""
+glass = 0.18
+rim = 0.6
+roundness = 1.0
+switcher = []
+from_wallpaper = false
+light = false
+
+[motion]
+entrance = true
+stagger_ms = 70
+shake = true
+shake_strength = 1.0
+success_zoom = 0.1
+idle_seconds = 30
+start_idle = true
+
+[motion.entrance_spring]
+stiffness = 120.0
+damping = 17.0
+
+[motion.pop_spring]
+stiffness = 260.0
+damping = 13.0
+
+[motion.shake_spring]
+stiffness = 1100.0
+damping = 16.0
+
+[motion.success_spring]
+stiffness = 55.0
+damping = 15.0
+
+[motion.idle_spring]
+stiffness = 140.0
+damping = 22.0
+
+[accessibility]
+reduced_motion = false
+large_text = false
+high_contrast = false
+
+[[layout]]
+element = "date"
+anchor = "top"
+x = 0.0
+y = 78.0
+scale = 1.0
+visible = true
+z = 1
+
+[[layout]]
+element = "clock"
+anchor = "top"
+x = 0.0
+y = 108.0
+scale = 1.0
+visible = true
+z = 1
+
+[[layout]]
+element = "user"
+anchor = "center"
+x = 0.0
+y = 40.0
+scale = 1.0
+visible = true
+z = 2
+
+[[layout]]
+element = "password"
+anchor = "center"
+x = 0.0
+y = 166.0
+scale = 1.0
+visible = true
+z = 3
+
+[[layout]]
+element = "users"
+anchor = "center"
+x = 0.0
+y = 262.0
+scale = 1.0
+visible = true
+z = 2
+
+[[layout]]
+element = "session"
+anchor = "bottom-left"
+x = 34.0
+y = -34.0
+scale = 1.0
+visible = true
+z = 2
+
+[[layout]]
+element = "power"
+anchor = "bottom-right"
+x = -34.0
+y = -34.0
+scale = 1.0
+visible = true
+z = 2
+
+[[layout]]
+element = "keyboard"
+anchor = "bottom"
+x = 0.0
+y = -38.0
+scale = 1.0
+visible = true
+z = 2
+
+[[layout]]
+element = "banner"
+anchor = "top"
+x = 0.0
+y = 34.0
+scale = 1.0
+visible = false
+z = 2
+
+[[layout]]
+element = "logo"
+anchor = "bottom"
+x = 0.0
+y = -96.0
+scale = 1.0
+visible = true
+z = 2
+
+[[layout]]
+element = "themes"
+anchor = "top-right"
+x = -28.0
+y = 28.0
+scale = 1.0
+visible = false
+z = 2
