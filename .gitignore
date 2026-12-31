@@ -48,3 +48,5 @@ share/fcitx5/themes/plasma
 /config/gtk-3.0/bookmarks
 /config/gtk-3.0/bookmarks
 /config/herdr
+/config/mandara/config.toml
+/config/mandara/generated/niri.kdl
