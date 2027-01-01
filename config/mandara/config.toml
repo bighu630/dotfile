@@ -31,7 +31,7 @@ app_icon_shape = "original"
 mode = "dark"
 transition_ms = 450
 last_preset = "mandara-corniche"
-auto = "manual"
+auto = "schedule"
 light_at = "07:00"
 dark_at = "19:00"
 sync_system = true
@@ -39,7 +39,7 @@ desktop_colors = true
 
 [theme.source]
 kind = "wallpaper"
-path = "/home/bighu/图片/Wallpapers/bgn/12.sync-conflict-20261129-120905-AQDFQVG.png"
+path = "/home/bighu/图片/Wallpapers/bgn/【哲风壁纸】2024-11-18 13:35:26.sync-conflict-20261129-120905-AQDFQVG.png"
 variant = "tonal-spot"
 seed = 0
 
@@ -57,9 +57,9 @@ order = ["main"]
 [bars.main]
 name = "Main bar"
 enabled = true
-layout = "floating-pills"
+layout = "notch"
 position = "top"
-height = 32.0
+height = 30.0
 edge_gap = 6.0
 pill_rows = "single"
 side_gap = 8.0
@@ -67,8 +67,8 @@ corner_radius = 15.0
 flare_radius = 18.0
 panel_radius = 26.0
 show_seconds = false
-opacity = 0.7
-blur = false
+opacity = 0.65000004
+blur = true
 left = [
     "launcher",
     "workspaces",
@@ -80,6 +80,7 @@ center = [
     "weather",
 ]
 right = [
+    "progress",
     "resources",
     "clipboard",
     "screenshot",
@@ -95,8 +96,8 @@ click_through = false
 right_click = "main-menu"
 right_click_gaps = false
 over_fullscreen = false
-chip_padding = 8.0
-chip_spacing = 2.0
+chip_padding = 6.0
+chip_spacing = 0.0
 tint = 0.0
 rim_width = 1.0
 rim_intensity = 1.0
@@ -109,27 +110,28 @@ separator = "none"
 floating_frame = false
 compact_height = 24.0
 notch_width = 0.82
-capsules = false
+capsules = true
 accent_line = true
 vertical_width = 40.0
 screen_frame = false
 frame_thickness = 6.0
 hover_highlight = true
-font_weight = 0
+font_weight = 600
 item_capsules = false
 capsule_fill = "container"
-capsule_strength = 1.15
+capsule_strength = 1.25
 capsule_outline = false
 window_gap = 0.0
 scroll = "none"
 item_shape = "capsule"
 icon_shape = "match"
-icon_fill = "match"
+icon_fill = "accent"
 item_inset = 3.0
 yours = [
     "power",
     "media",
     "weather",
+    "progress",
 ]
 hidden_items = []
 
@@ -174,7 +176,7 @@ stretch = 0.0
 parallax = 0.0
 
 [typography]
-ui_font = "Inter"
+ui_font = "苹方"
 display_font = "Alexandria"
 arabic_font = "Alexandria"
 mono_font = "JetBrainsMono Nerd Font"
@@ -197,7 +199,7 @@ kde = true
 browsers = true
 
 [font_library]
-online = false
+online = true
 sources = []
 
 [wallpaper]
@@ -209,7 +211,7 @@ picker_style = "slices"
 picker_size = 1.0
 picker_focus = 2.6
 picker_names = true
-path = "/home/bighu/图片/Wallpapers/bgn/12.sync-conflict-20261129-120905-AQDFQVG.png"
+path = "/home/bighu/图片/Wallpapers/bgn/【哲风壁纸】2024-11-18 13:35:26.sync-conflict-20261129-120905-AQDFQVG.png"
 share_with_login = true
 depth_effect = true
 clock_x = 0.48613182
@@ -359,24 +361,24 @@ prefix = "@"
 global = true
 
 [launcher.providers.clipboard]
-enabled = true
+enabled = false
 prefix = "#"
 global = false
 
 [launcher.providers.wallpapers]
-enabled = true
+enabled = false
 prefix = "*"
 global = false
 
 [launcher.providers.files]
-enabled = true
+enabled = false
 prefix = "~"
 global = false
 
 [launcher.providers.actions]
-enabled = true
+enabled = false
 prefix = ">"
-global = true
+global = false
 
 [launcher.providers.universe]
 enabled = true
@@ -681,17 +683,30 @@ enabled = [
     "media",
     "weather",
     "equalizer",
+    "feeds",
+    "progress",
+    "screen-time",
 ]
-disabled = ["dock"]
+disabled = [
+    "dock",
+    "gpui-universe",
+]
+
+[plugins.settings.active-window]
+show = "app"
 
 [plugins.settings.equalizer]
 on = true
 
 [plugins.settings.media]
+bar_title = true
 visualizer_style = "wave"
 
 [plugins.settings.power]
 bar_percent = true
+
+[plugins.settings.progress]
+show_when_idle = true
 
 [plugins.settings.weather]
 latitude = 22.55
@@ -700,6 +715,7 @@ longitude = 114.05
 
 [plugins.switch_offs]
 dock = 1798551831279032
+gpui-universe = 1798771120453169
 
 [sidebar]
 enabled = false
@@ -1311,11 +1327,11 @@ agenda_days = 7
 
 [location]
 shared = true
-mode = "geoclue"
-latitude = 35.68
-longitude = 139.65
-name = "GeoIP (ichnaea)"
-timezone = ""
+mode = "manual"
+latitude = 22.343
+longitude = 113.525
+name = "深圳"
+timezone = "Asia/Shanghai"
 
 [weather]
 enabled = true

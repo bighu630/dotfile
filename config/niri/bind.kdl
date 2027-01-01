@@ -35,9 +35,12 @@ binds {
     // Example volume keys mappings for PipeWire & WirePlumber.
     // The allow-when-locked=true property makes them work even when the session is locked.
     // Using spawn-sh allows to pass multiple arguments together with the command.
-    XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05+"; }
-    XF86AudioLowerVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05-"; }
-    XF86AudioMute        allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
+    // Volume keys go through Mandara: with the equalizer enabled, the PipeWire
+    // default sink is the virtual "mandara_equalizer", so plain wpctl would
+    // change the equalizer gain instead of the real speaker and skip Mandara's OSD.
+    XF86AudioRaiseVolume allow-when-locked=true { spawn "/home/bighu/.local/bin/mandara" "msg" "audio" "volume" "up"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn "/home/bighu/.local/bin/mandara" "msg" "audio" "volume" "down"; }
+    XF86AudioMute        allow-when-locked=true { spawn "/home/bighu/.local/bin/mandara" "msg" "audio" "mute"; }
     XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
 
     // Example brightness key mappings for brightnessctl.
